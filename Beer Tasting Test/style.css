@@ -1771,10 +1771,15 @@ body {
         animation: none;
         opacity: 1;
         transform: none;
-    }
+   }
 
-    .opening {
-        animation: none;
-    }
+   .opening {
+        display: none;  /* animation: none; から変更 */
+   }
 
+}
+
+100% {
+   opacity: 0;
+   visibility: hidden;  /* 追加 */
 }
