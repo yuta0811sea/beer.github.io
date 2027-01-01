@@ -1439,8 +1439,8 @@ body {
     --------------------------------- */
 
     .site {
-        width: 560px;
-        max-width: 560px;
+        width: 700px;
+        max-width: 700px;
 
         margin-left: calc(50% - 375px);
         margin-right: 0;
@@ -1449,7 +1449,7 @@ body {
 
     /* 質問の選択肢も幅に合わせて広げる */
     .question-options {
-        max-width: 480px;
+        max-width: 620px;
     }
 
     /* Loading画面は全面を同じ赤にする */
